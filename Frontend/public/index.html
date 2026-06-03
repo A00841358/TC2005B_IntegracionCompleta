@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Mi primer página web</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+     <div class="container-fluid">
+    <!--Logo navbar-->
+    <a class="navbar-brand" href="./"><strong>SR</strong></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+            <!-- Home navbar -->
+          <a class="nav-link active" aria-current="page" href="./">Home</a>
+        </li>
+        <li class="nav-item">
+            <!-- Profile navbar-->
+          <a class="nav-link" href="./profile/">Perfil</a>
+        </li>
+        <li class="nav-item dropdown">
+            <!--Tags navbar -->
+          <a class="nav-link" href="./tags/">Tags</a>
+        </li>
+      </ul>
+    </div>
+    </div>
+</nav>
+
+<div class="User">
+<form>
+  <h1>Log In</h1>
+    <div>
+        <label for="username" class="loginLabel">Usuario</label>
+        <input type="text" id="username" class="loginText"></br>
+    </div>
+
+    <div>
+        <label for="password" class="loginLabel">Contraseña</label>
+        <input type="password" id="password" class="loginText"></br>
+    </div>
+    <div>
+      <input class="buttonLogin" type="submit" id="btnEntrar" value="Entrar"/>
+    </div>
+
+    <div class="radioOptions">
+      <div>
+        <input type="radio" name="opcion" id="invitado">
+        <label for="invitado">Invitado</label>
+      </div>
+      <div>
+        <input type="radio" name="opcion" id="administrador">
+        <label for="administrador">Administrador</label>
+      </div>
+    </div>
+
+    <div class="location">
+    <div>
+      <select id="paises">
+      <option value="">-Selecciona un pais-</option>
+      </select>
+    </div>
+    <div>
+      <select id="regiones">
+        <option value="">-Selecciona una region-</option>
+      </select>
+    </div>
+    </div>
+
+  <div class="checks">
+    <div>
+        <input type="checkbox" id="extraCheck">
+        <label for="extraCheck">Acepto política de privacidad</label>
+    </div>
+
+    <div>
+      <input type="checkbox" name="terms" id="terms">
+      <label for="terms">Terminos y condiciones</label>
+    </div>
+  </div>
+</div>
+</form>
+
+<footer class="loginTest">
+    <small>
+        Usuario: 1234 <br> Contraseña: 1234
+    </small>
+</footer>
+
+    <script src="../Scripts/script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
